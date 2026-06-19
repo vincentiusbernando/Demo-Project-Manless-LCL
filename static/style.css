@@ -1,0 +1,59 @@
+body{
+    margin:0;
+    font-family:Arial;
+    display:flex;
+    height:100vh;
+}
+
+.sidebar{
+    width:320px;
+    background:#1e293b;
+    color:white;
+    padding:20px;
+}
+
+.main{
+    flex:1;
+    text-align:center;
+    padding:30px;
+}
+
+.avatar{
+    width:250px;
+}
+
+#record{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:none;
+    background:#2563eb;
+    color:white;
+    font-size:32px;
+    cursor:pointer;
+}
+
+.recording{
+    background:red !important;
+}
+
+.state-item{
+    margin:10px 0;
+    padding:8px;
+    background:#334155;
+    border-radius:8px;
+}
+
+.changed{
+    background:#16a34a !important;
+}
+
+.message{
+    text-align:left;
+    max-width:800px;
+    margin:auto;
+    margin-top:10px;
+    padding:10px;
+    background:#f1f5f9;
+    border-radius:8px;
+}

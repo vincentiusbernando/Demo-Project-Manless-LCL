@@ -1,0 +1,1 @@
+hf download Systran/faster-whisper-medium --local-dir ./models/faster-whisper-medium
